@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-page" class="Game">
+        <h1>Welcome to the Quiz Game!</h1><br>
+        <p>Test your knowledge and have fun!</p><br>
+        <button id="start-btn" class="btn">Start Quiz</button>
+    </div>
+    <div id="category-page" class="Game" style="display: none;">
+        <h1>Select a Category</h1>
+        <button class="category-btn" data-category="HTML">HTML</button>
+        <button class="category-btn" data-category="CSS">CSS</button>
+        <button class="category-btn" data-category="JavaScript">JavaScript</button>
+        <button class="category-btn" data-category="Python">Python</button>
+        <button class="category-btn" data-category="C++">C++</button>
+    </div>
+    <div id="quiz-page" class="Game" style="display: none;">
+        <h1>Simple Quiz</h1>
+        <div class="timer">
+            <p>Time Left: <span id="timer">15</span> seconds</p>
+        </div>
+        <div class="Quiz">
+            <h2 id="question">Question goes here</h2>
+            <div id="answer-buttons"></div>
+            <button id="next-btn">Next</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
