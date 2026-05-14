@@ -1,0 +1,1 @@
+This project is a Quiz Game developed using HTML, CSS, and JavaScript. The system allows users to test their programming knowledge through multiple-choice questions from different categories. It provides an interactive and beginner-friendly interface with a timer and score tracking system.
